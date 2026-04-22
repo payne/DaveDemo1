@@ -1,0 +1,4 @@
+pdf2image==1.17.0
+pillow==12.2.0
+pypdf==6.10.2
+pyzbar==0.1.9

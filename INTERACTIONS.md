@@ -25,3 +25,17 @@
 - Pages 2-12: Named by QR code content (format: YYYYMMXXX)
   - `202601001.pdf` through `202601020_202601021.pdf`
 - Pages with two QR codes have combined filenames (e.g., `202601004_202601005.pdf`)
+
+### Interaction 3
+**User Request:** Create a markdown file describing the model that was used for this session.
+
+**Action Taken:** Created `MODEL.md` with details about Claude Opus 4.5 (claude-opus-4-5-20251101), including model ID, provider, knowledge cutoff, and capabilities demonstrated in this session.
+
+### Interaction 4
+**User Request:** Create a requirements.txt for the python
+
+**Action Taken:** Created `requirements.txt` with pinned versions of all Python dependencies:
+- pdf2image==1.17.0
+- pillow==12.2.0
+- pypdf==6.10.2
+- pyzbar==0.1.9
